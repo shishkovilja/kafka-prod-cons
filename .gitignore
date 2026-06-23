@@ -33,5 +33,5 @@ target/
 *.iml
 
 # Ignite work directories
-/ignitop-integration-tests/ignite/
 /work
+/ignite
